@@ -1,0 +1,745 @@
+{
+ "best": {
+  "co_winners": [],
+  "entries": [
+   {
+    "bench": [
+     {
+      "came_on": false,
+      "id": 497,
+      "points": 0,
+      "subbed_out": false
+     },
+     {
+      "came_on": false,
+      "id": 208,
+      "points": 0,
+      "subbed_out": true
+     },
+     {
+      "came_on": false,
+      "id": 229,
+      "points": 0,
+      "subbed_out": true
+     },
+     {
+      "came_on": false,
+      "id": 439,
+      "points": 0,
+      "subbed_out": true
+     }
+    ],
+    "bench_points": 0,
+    "bench_scored": 0,
+    "chip": null,
+    "entry_id": 22600,
+    "formation": "4-4-2",
+    "manager_name": "月下 尘星",
+    "overall_rank": 7970305,
+    "points": 65,
+    "prev_overall_rank": 8667754,
+    "starters": [
+     {
+      "captain": false,
+      "code": 204936,
+      "id": 384,
+      "multiplier": 1,
+      "name": "Donnarumma",
+      "points": 6,
+      "pos": "GK",
+      "sub_in": false,
+      "team": "MCI",
+      "team_code": 43,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 106760,
+      "id": 423,
+      "multiplier": 1,
+      "name": "Shaw",
+      "points": 7,
+      "pos": "DEF",
+      "sub_in": false,
+      "team": "MUN",
+      "team_code": 1,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 219924,
+      "id": 259,
+      "multiplier": 1,
+      "name": "Diop",
+      "points": 3,
+      "pos": "DEF",
+      "sub_in": true,
+      "team": "IPS",
+      "team_code": 40,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 247348,
+      "id": 201,
+      "multiplier": 1,
+      "name": "Muñoz",
+      "points": 4,
+      "pos": "DEF",
+      "sub_in": false,
+      "team": "NFO",
+      "team_code": 17,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 451284,
+      "id": 175,
+      "multiplier": 1,
+      "name": "van Ewijk",
+      "points": 8,
+      "pos": "DEF",
+      "sub_in": true,
+      "team": "COV",
+      "team_code": 9,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 437730,
+      "id": 397,
+      "multiplier": 1,
+      "name": "Semenyo",
+      "points": 1,
+      "pos": "MID",
+      "sub_in": false,
+      "team": "MCI",
+      "team_code": 43,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 448047,
+      "id": 155,
+      "multiplier": 1,
+      "name": "Enzo",
+      "points": 11,
+      "pos": "MID",
+      "sub_in": false,
+      "team": "MCI",
+      "team_code": 43,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 222531,
+      "id": 480,
+      "multiplier": 1,
+      "name": "Gibbs-White",
+      "points": 8,
+      "pos": "MID",
+      "sub_in": false,
+      "team": "NFO",
+      "team_code": 17,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 201658,
+      "id": 68,
+      "multiplier": 1,
+      "name": "Tavernier",
+      "points": 1,
+      "pos": "MID",
+      "sub_in": true,
+      "team": "BOU",
+      "team_code": 91,
+      "vice": false
+     },
+     {
+      "captain": true,
+      "code": 223094,
+      "id": 411,
+      "multiplier": 2,
+      "name": "Haaland",
+      "points": 8,
+      "pos": "FWD",
+      "sub_in": false,
+      "team": "MCI",
+      "team_code": 43,
+      "vice": false
+     },
+     {
+      "captain": false,
+      "code": 502500,
+      "id": 106,
+      "multiplier": 1,
+      "name": "Thiago",
+      "points": 0,
+      "pos": "FWD",
+      "sub_in": false,
+      "team": "BRE",
+      "team_code": 94,
+      "vice": true
+     }
+    ],
+    "subs": [
+     {
+      "in": 259,
+      "in_name": "Diop",
+      "out": 229,
+      "out_name": "Tarkowski"
+     },
+     {
+      "in": 68,
+      "in_name": "Tavernier",
+      "out": 208,
+      "out_name": "Sarr"
+     },
+     {
+      "in": 175,
+      "in_name": "van Ewijk",
+      "out": 439,
+      "out_name": "Šeško"
+     }
+    ],
+    "team_name": "僵尸欧迅"
+   }
+  ],
+  "margin": 2,
+  "runner_up": {
+   "entry_id": 2493076,
+   "points": 63.0,
+   "team_name": "僵尸xzz"
+  },
+  "runner_up_points": 63.0
+ },
+ "content": {
+  "approved_at": "2026-12-04T22:59:19+08:00",
+  "edited_by": "小娜",
+  "facts_hash": "sha256:47e3b9fb561e9972f63fd06bf429dca3757160f3aedab75d99a9979f6d1e9465",
+  "gw": 13,
+  "headline": "僵尸海笛 870 分领跑，僵尸欧迅 65 分拿下单轮最高",
+  "needs_refresh": false,
+  "published_at": "2026-12-04T22:59:19+08:00",
+  "revision": 1,
+  "sections": {
+   "best": {
+    "headline": "僵尸欧迅 65 分，僵尸xzz 63 分紧随",
+    "paragraphs": [
+     "GW13 单轮最高分属于僵尸欧迅（65 分），领先次高的僵尸xzz（63 分）2 分。",
+     "这套 65 分来自四后卫、四中场的首发：Enzo 11 分，van Ewijk 8 分，Gibbs-White 8 分，队长 Haaland 8 分翻倍，Shaw 7 分，Donnarumma 6 分，Muñoz 4 分，Diop 3 分，Semenyo 与 Tavernier 各 1 分，Thiago 0 分。",
+     "三次自动替补都补在首发熄火的位置：Diop 换下 Tarkowski、Tavernier 换下 Sarr、van Ewijk 换下 Šeško，替补席本轮 0 分未计入。他本轮 overall 排名从第 8,667,754 名升到第 7,970,305 名。"
+    ],
+    "title": "本周最佳：僵尸欧迅 65 分，僵尸xzz 63 分紧随"
+   },
+   "in_form": {
+    "headline": "僵尸色四轮 229 分，联赛排名升 49 位",
+    "paragraphs": [
+     "最近四轮（GW10–13）状态最热的选手是僵尸色：52 → 59 → 79 → 39，合计 229 分，全联赛第一。",
+     "联赛名次从第 72 位升到第 23 位，上升 49 位；overall 排名也从第 4,016,540 名推进到第 2,087,290 名。",
+     "四轮里他拿过一次单轮最高（GW12 的 79 分），本轮虽然只有 39 分，仍靠前几轮的积累把名次稳在前二十五。"
+    ],
+    "title": "状态正佳：僵尸色四轮 229 分，联赛排名升 49 位"
+   },
+   "leader": {
+    "headline": "僵尸海笛 870 分，优势收窄到 42 分",
+    "paragraphs": [
+     "僵尸海笛以 870 分继续领跑，领先第二名僵尸农场主（828 分）42 分；优势从 GW12 的 53 分有所收窄。",
+     "本轮他拿到 44 分，overall 排名从第 8,935 名退到第 16,695 名。",
+     "赛季走势：GW1 第 29 → GW4 首次登顶 → GW6 被追平后按排序落到第二 → GW7 夺回榜首；此后领先优势 28 → 39 → 29 → 48 → 37 → 53 → 42 分，榜首位置仍然稳固。"
+    ],
+    "title": "领头羊：僵尸海笛 870 分，优势收窄到 42 分"
+   },
+   "overview": {
+    "headline": "全员合规，均分落后大盘 2.1 分",
+    "paragraphs": [
+     "GW13 犯规检测 0 队犯规、0 队待复核，僵尸联赛继续保持全员合规。",
+     "本轮橘僵联平均 40.9 分，比全体玩家平均 43.0 分低 2.1 分；相比 GW12 的 +3.4 分，这一轮整体跑输大盘。",
+     "目前联赛总分平均 709.0 分（中位 714.0），按 101 队总分-排名拟合，约对应全体第 3,860,308 名；本轮最低分为僵尸武大三粗的 14 分。"
+    ],
+    "title": "总览：全员合规，均分落后大盘 2.1 分"
+   },
+   "top_group": {
+    "headline": "僵尸B15 升到第五，僵尸吉鲁退到第八",
+    "paragraphs": [
+     "第二到第十名从 828 分到 784 分，本轮前十出现两组同分：僵尸B15 与僵尸脑同为 801 分，僵尸吉鲁与僵尸俊凯同为 799 分。",
+     "僵尸B15 本轮 55 分，上升 4 位到第 5，是前十中上升最多的队伍；僵尸传奇 52 分上升 2 位到第 10。",
+     "僵尸吉鲁 42 分退 2 位到第 8，僵尸俊凯 49 分退 1 位到第 9，僵尸脑 35 分退 1 位到第 6；僵尸农场主、僵尸扎、僵尸LAK、僵尸kimi 名次不变。"
+    ],
+    "title": "第一集团：僵尸B15 升到第五，僵尸吉鲁退到第八"
+   },
+   "watch": {
+    "headline": "僵尸小卡四轮 224 分，紧追僵尸色",
+    "paragraphs": [
+     "本期值得关注的是僵尸小卡：最近四轮（GW10–13）66 → 47 → 75 → 36，合计 224 分，排联盟第二，仅次于僵尸色的 229 分。",
+     "联赛名次从第 62 位升到第 22 位，上升 40 位；overall 排名从第 3,550,498 名推进到第 1,970,184 名。",
+     "本轮 36 分是他四轮里最低的一轮，但在阵容冻结、只能靠自动替补的赛制里，四轮合计能排到第二，说明他的球员轮换正好踩在得分窗口上，后续值得继续盯。"
+    ],
+    "title": "值得关注：僵尸小卡四轮 224 分，紧追僵尸色"
+   }
+  },
+  "status": "published",
+  "updated_at": "2026-12-04T22:59:19+08:00"
+ },
+ "dq_effective_from_gw": 2,
+ "dq_excluded": 4,
+ "foul": {
+  "checked": true,
+  "checked_at": "2026-12-02T07:33:13.803754",
+  "fouls": 0,
+  "reviews": 0,
+  "source": "gw13.foul.json",
+  "zero_streak": 0
+ },
+ "generated_at": "2026-12-04T22:54:24+08:00",
+ "gw": 13,
+ "in_form": {
+  "entry_id": 39963,
+  "last": [
+   {
+    "gw": 10,
+    "points": 52
+   },
+   {
+    "gw": 11,
+    "points": 59
+   },
+   {
+    "gw": 12,
+    "points": 79
+   },
+   {
+    "gw": 13,
+    "points": 39
+   }
+  ],
+  "overall_before": 4016540,
+  "overall_now": 2087290,
+  "rank_before": 72,
+  "rank_change": 49,
+  "rank_now": 23,
+  "second_sum": 224.0,
+  "second_team": "",
+  "sum": 229.0,
+  "sum_rank": 1,
+  "team_name": "僵尸色",
+  "window": [
+   10,
+   13
+  ]
+ },
+ "leader": {
+  "delta": -7760,
+  "direction": "down",
+  "entry_id": 38293,
+  "lead": 42,
+  "overall_rank": 16695,
+  "prev_overall_rank": 8935,
+  "second": {
+   "entry_id": 6986242,
+   "team_name": "僵尸农场主",
+   "total": 828.0
+  },
+  "streak": [
+   {
+    "event_points": 70,
+    "gap_to_first": -29,
+    "gw": 1,
+    "lead": 0,
+    "overall_rank": 529735,
+    "rank": 29,
+    "total": 70
+   },
+   {
+    "event_points": 104,
+    "gap_to_first": -22,
+    "gw": 2,
+    "lead": 0,
+    "overall_rank": 338418,
+    "rank": 15,
+    "total": 174
+   },
+   {
+    "event_points": 52,
+    "gap_to_first": -19,
+    "gw": 3,
+    "lead": 0,
+    "overall_rank": 390143,
+    "rank": 11,
+    "total": 226
+   },
+   {
+    "event_points": 111,
+    "gap_to_first": 11,
+    "gw": 4,
+    "lead": 11,
+    "overall_rank": 27312,
+    "rank": 1,
+    "total": 337
+   },
+   {
+    "event_points": 63,
+    "gap_to_first": 17,
+    "gw": 5,
+    "lead": 17,
+    "overall_rank": 7027,
+    "rank": 1,
+    "total": 400
+   },
+   {
+    "event_points": 59,
+    "gap_to_first": 0,
+    "gw": 6,
+    "lead": 0,
+    "overall_rank": 43178,
+    "rank": 2,
+    "total": 459
+   },
+   {
+    "event_points": 85,
+    "gap_to_first": 28,
+    "gw": 7,
+    "lead": 28,
+    "overall_rank": 13353,
+    "rank": 1,
+    "total": 544
+   },
+   {
+    "event_points": 61,
+    "gap_to_first": 39,
+    "gw": 8,
+    "lead": 39,
+    "overall_rank": 4288,
+    "rank": 1,
+    "total": 605
+   },
+   {
+    "event_points": 45,
+    "gap_to_first": 29,
+    "gw": 9,
+    "lead": 29,
+    "overall_rank": 27485,
+    "rank": 1,
+    "total": 650
+   },
+   {
+    "event_points": 69,
+    "gap_to_first": 48,
+    "gw": 10,
+    "lead": 48,
+    "overall_rank": 25011,
+    "rank": 1,
+    "total": 719
+   },
+   {
+    "event_points": 31,
+    "gap_to_first": 37,
+    "gw": 11,
+    "lead": 37,
+    "overall_rank": 41060,
+    "rank": 1,
+    "total": 750
+   },
+   {
+    "event_points": 76,
+    "gap_to_first": 53,
+    "gw": 12,
+    "lead": 53,
+    "overall_rank": 8935,
+    "rank": 1,
+    "total": 826
+   },
+   {
+    "event_points": 44,
+    "gap_to_first": 42,
+    "gw": 13,
+    "lead": 42,
+    "overall_rank": 16695,
+    "rank": 1,
+    "total": 870
+   }
+  ],
+  "team_name": "僵尸海笛",
+  "total": 870.0
+ },
+ "league_meta": {
+  "chips_applicable": false,
+  "team_count": 101,
+  "worst": {
+   "points": 14,
+   "team_name": "僵尸武大三粗"
+  }
+ },
+ "overview": {
+  "diff": -2.1,
+  "is_estimate": true,
+  "overall_avg": 43.0,
+  "overall_rank_max": 10376842,
+  "overall_rank_min": 16695,
+  "prev_gw_diff": 3.4,
+  "rank_of_avg_points_estimate": 3860308,
+  "season_worst_diff": -7.9,
+  "total_avg": 709.0,
+  "total_median": 714.0,
+  "zbl_avg": 40.9
+ },
+ "published_at": "2026-12-04T22:59:19+08:00",
+ "season": "2627",
+ "status": "published",
+ "team_count": 101,
+ "team_names": {
+  "100586": "僵尸Alger",
+  "102177": "僵尸霆",
+  "114733": "僵尸波",
+  "1156075": "僵尸哈",
+  "12869": "僵尸E",
+  "1353220": "僵尸将臣",
+  "1423179": "僵尸毛",
+  "158694": "僵尸小卡",
+  "1654415": "僵尸Conan",
+  "16962": "僵尸团",
+  "176642": "僵尸笨",
+  "182776": "僵尸kw",
+  "1846031": "僵尸胡",
+  "188016": "僵尸dt",
+  "19148": "僵尸B15",
+  "192199": "僵尸僵",
+  "20359": "僵尸新",
+  "20362": "僵尸che",
+  "21173": "僵尸荷",
+  "21766": "僵尸驰",
+  "22600": "僵尸欧迅",
+  "2297516": "僵尸尼",
+  "2307414": "僵尸吴",
+  "234814": "僵尸橘",
+  "2459359": "僵尸鬼",
+  "2459887": "僵尸龙王",
+  "2460905": "僵尸扣",
+  "2463039": "僵尸美凌格",
+  "2468224": "僵尸船",
+  "2473971": "僵尸818",
+  "247810": "僵尸背头",
+  "2488478": "僵尸歪",
+  "2493076": "僵尸xzz",
+  "24932": "僵史史",
+  "2498157": "僵尸果",
+  "2499268": "僵尸猪",
+  "25053": "僵尸赵",
+  "250721": "僵尸雷子",
+  "2549850": "僵尸Yemon",
+  "2583556": "僵尸ginger",
+  "2656396": "僵尸Dtum",
+  "2668675": "僵尸霉霉",
+  "2675893": "僵尸软糖",
+  "2695340": "僵尸番茄狗",
+  "27004": "僵尸吉鲁",
+  "27198": "僵尸数字",
+  "273861": "僵尸哀",
+  "27901": "僵尸ro",
+  "2922022": "僵尸星魂",
+  "302417": "僵尸甲",
+  "3047306": "僵尸小火龙",
+  "31817": "僵尸机",
+  "3242549": "僵尸Clichy",
+  "3267275": "僵尸反三俗",
+  "3324": "僵尸堡",
+  "3468570": "僵尸天才",
+  "35654": "僵尸青森",
+  "3667894": "僵尸mk",
+  "3775621": "僵尸马",
+  "38293": "僵尸海笛",
+  "3877135": "僵尸发",
+  "3936346": "僵尸豆",
+  "39639": "僵尸炮",
+  "3966621": "僵尸andy",
+  "39853": "僵尸扎",
+  "39963": "僵尸色",
+  "4013197": "僵尸虎",
+  "4028335": "僵尸班",
+  "41051": "僵尸LAK",
+  "410867": "僵尸翼",
+  "41403": "僵尸K",
+  "4764595": "僵尸14",
+  "4764624": "僵尸条",
+  "4765290": "僵尸鹰",
+  "4775017": "僵尸小光",
+  "4798217": "僵尸law陈",
+  "4850147": "僵尸梨",
+  "4854554": "僵尸武大三粗",
+  "48777": "僵尸三儿",
+  "5122813": "僵尸杭",
+  "55436": "僵尸传奇",
+  "5963015": "僵尸吴佳慧",
+  "5963427": "僵尸师弟",
+  "680025": "僵尸春",
+  "681465": "僵尸Pluto",
+  "681608": "僵尸丹顿",
+  "688913": "僵尸kimi",
+  "69835": "僵尸Disco",
+  "6986242": "僵尸农场主",
+  "700554": "僵尸椰",
+  "705380": "僵尸G",
+  "708496": "僵尸俊凯",
+  "740921": "僵尸光",
+  "741774": "僵尸脑",
+  "748108": "僵尸雕",
+  "74886": "僵尸gu",
+  "7488949": "僵尸林黄",
+  "7549452": "僵尸W²",
+  "7566792": "僵尸快乐时光",
+  "760250": "僵尸DDDD",
+  "763946": "僵尸平",
+  "7683161": "僵尸R",
+  "829545": "僵尸企鹅",
+  "8804676": "僵尸熊",
+  "9018": "僵尸北海"
+ },
+ "top_group": [
+  {
+   "entry_id": 6986242,
+   "event_total": 55.0,
+   "manager_name": "Jim Guo",
+   "overall_rank": 195116,
+   "prev_rank": 2,
+   "rank": 2,
+   "rank_change": 0,
+   "team_name": "僵尸农场主",
+   "tie": false,
+   "total": 828.0
+  },
+  {
+   "entry_id": 39853,
+   "event_total": 46.0,
+   "manager_name": "僵尸 扎",
+   "overall_rank": 325859,
+   "prev_rank": 3,
+   "rank": 3,
+   "rank_change": 0,
+   "team_name": "僵尸扎",
+   "tie": false,
+   "total": 816.0
+  },
+  {
+   "entry_id": 41051,
+   "event_total": 37.0,
+   "manager_name": "LA LAK",
+   "overall_rank": 508455,
+   "prev_rank": 4,
+   "rank": 4,
+   "rank_change": 0,
+   "team_name": "僵尸LAK",
+   "tie": false,
+   "total": 804.0
+  },
+  {
+   "entry_id": 19148,
+   "event_total": 55.0,
+   "manager_name": "僵尸 B15",
+   "overall_rank": 563048,
+   "prev_rank": 9,
+   "rank": 5,
+   "rank_change": 4,
+   "team_name": "僵尸B15",
+   "tie": false,
+   "total": 801.0
+  },
+  {
+   "entry_id": 741774,
+   "event_total": 35.0,
+   "manager_name": "H B",
+   "overall_rank": 563048,
+   "prev_rank": 5,
+   "rank": 6,
+   "rank_change": -1,
+   "team_name": "僵尸脑",
+   "tie": true,
+   "total": 801.0
+  },
+  {
+   "entry_id": 688913,
+   "event_total": 48.0,
+   "manager_name": "Kimi Xu",
+   "overall_rank": 581866,
+   "prev_rank": 7,
+   "rank": 7,
+   "rank_change": 0,
+   "team_name": "僵尸kimi",
+   "tie": false,
+   "total": 800.0
+  },
+  {
+   "entry_id": 27004,
+   "event_total": 42.0,
+   "manager_name": "Amy Neverland",
+   "overall_rank": 600985,
+   "prev_rank": 6,
+   "rank": 8,
+   "rank_change": -2,
+   "team_name": "僵尸吉鲁",
+   "tie": false,
+   "total": 799.0
+  },
+  {
+   "entry_id": 708496,
+   "event_total": 49.0,
+   "manager_name": "Cheny Ye",
+   "overall_rank": 600985,
+   "prev_rank": 8,
+   "rank": 9,
+   "rank_change": -1,
+   "team_name": "僵尸俊凯",
+   "tie": true,
+   "total": 799.0
+  },
+  {
+   "entry_id": 55436,
+   "event_total": 52.0,
+   "manager_name": "骥 郝",
+   "overall_rank": 940430,
+   "prev_rank": 12,
+   "rank": 10,
+   "rank_change": 2,
+   "team_name": "僵尸传奇",
+   "tie": false,
+   "total": 784.0
+  }
+ ],
+ "watch": {
+  "entry_id": 158694,
+  "last": [
+   {
+    "gw": 10,
+    "points": 66
+   },
+   {
+    "gw": 11,
+    "points": 47
+   },
+   {
+    "gw": 12,
+    "points": 75
+   },
+   {
+    "gw": 13,
+    "points": 36
+   }
+  ],
+  "overall_before": 3550498,
+  "overall_now": 1970184,
+  "rank_before": 62,
+  "rank_change": 40,
+  "rank_now": 22,
+  "sum": 224.0,
+  "sum_rank": 2,
+  "team_name": "僵尸小卡",
+  "window": [
+   10,
+   13
+  ]
+ },
+ "worst": {
+  "points": 14,
+  "team_name": "僵尸武大三粗"
+ }
+}
