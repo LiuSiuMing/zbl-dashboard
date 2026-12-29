@@ -1,264 +1,415 @@
 {
- "season": "2324",
- "entries": {
-  "ZID000001": {
-   "team_name": "僵尸橘",
-   "total": 2188,
-   "rank_pts": 37,
-   "cup_pts": 15,
-   "goat_total": 2240
-  },
-  "ZID000002": {
-   "team_name": "僵尸平",
-   "total": 2124,
-   "rank_pts": 36,
-   "cup_pts": 30,
-   "goat_total": 2190
-  },
-  "ZID000003": {
-   "team_name": "僵尸哀",
-   "total": 2114,
-   "rank_pts": 35,
-   "cup_pts": 5,
-   "goat_total": 2154
-  },
-  "ZID000004": {
-   "team_name": "僵尸机",
-   "total": 2043,
-   "rank_pts": 34,
-   "cup_pts": 10,
-   "goat_total": 2087
-  },
-  "ZID000005": {
-   "team_name": "僵尸豆",
-   "total": 2020,
-   "rank_pts": 33,
-   "cup_pts": 5,
-   "goat_total": 2058
-  },
-  "ZID000006": {
-   "team_name": "僵尸班",
-   "total": 2014,
-   "rank_pts": 32,
-   "cup_pts": 5,
-   "goat_total": 2051
-  },
-  "ZID000007": {
-   "team_name": "僵尸发",
-   "total": 2004,
-   "rank_pts": 31,
-   "cup_pts": 10,
-   "goat_total": 2045
-  },
-  "ZID000008": {
-   "team_name": "僵尸条",
-   "total": 2000,
-   "rank_pts": 30,
-   "cup_pts": 10,
-   "goat_total": 2040
-  },
-  "ZID000009": {
-   "team_name": "僵尸歪",
-   "total": 1989,
-   "rank_pts": 29,
-   "cup_pts": 5,
-   "goat_total": 2023
-  },
-  "ZID000010": {
-   "team_name": "僵尸果",
-   "total": 1973,
-   "rank_pts": 28,
-   "cup_pts": 10,
-   "goat_total": 2011
-  },
-  "ZID000011": {
-   "team_name": "僵尸哈",
-   "total": 1970,
-   "rank_pts": 27,
-   "cup_pts": 5,
-   "goat_total": 2002
-  },
-  "ZID000013": {
-   "team_name": "僵尸K",
-   "total": 1941,
-   "rank_pts": 26,
-   "cup_pts": 5,
-   "goat_total": 1972
-  },
-  "ZID000012": {
-   "team_name": "僵尸扎",
-   "total": 1937,
-   "rank_pts": 25,
-   "cup_pts": 25,
-   "goat_total": 1987
-  },
-  "ZID000016": {
-   "team_name": "僵尸ginger",
-   "total": 1930,
-   "rank_pts": 24,
-   "cup_pts": 5,
-   "goat_total": 1959
-  },
-  "ZID000014": {
-   "team_name": "僵尸三儿",
-   "total": 1929,
-   "rank_pts": 23,
-   "cup_pts": 10,
-   "goat_total": 1962
-  },
-  "ZID000015": {
-   "team_name": "Lia Lee",
-   "total": 1924,
-   "rank_pts": 22,
-   "cup_pts": 15,
-   "goat_total": 1961
-  },
-  "ZID000019": {
-   "team_name": "僵尸熊",
-   "total": 1910,
-   "rank_pts": 21,
-   "cup_pts": 5,
-   "goat_total": 1936
-  },
-  "ZID000018": {
-   "team_name": "僵尸吴",
-   "total": 1905,
-   "rank_pts": 20,
-   "cup_pts": 15,
-   "goat_total": 1940
-  },
-  "ZID000017": {
-   "team_name": "僵尸andy",
-   "total": 1904,
-   "rank_pts": 19,
-   "cup_pts": 20,
-   "goat_total": 1943
-  },
-  "ZID000020": {
-   "team_name": "僵尸胡",
-   "total": 1876,
-   "rank_pts": 18,
-   "cup_pts": 5,
-   "goat_total": 1899
-  },
-  "ZID000021": {
-   "team_name": "僵尸炮",
-   "total": 1876,
-   "rank_pts": 18,
-   "cup_pts": 5,
-   "goat_total": 1899
-  },
-  "ZID000022": {
-   "team_name": "僵尸驰",
-   "total": 1867,
-   "rank_pts": 16,
-   "cup_pts": 10,
-   "goat_total": 1893
-  },
-  "ZID000023": {
-   "team_name": "僵尸色",
-   "total": 1844,
-   "rank_pts": 15,
-   "cup_pts": 5,
-   "goat_total": 1864
-  },
-  "ZID000025": {
-   "team_name": "僵尸锤",
-   "total": 1830,
-   "rank_pts": 14,
-   "cup_pts": 5,
-   "goat_total": 1849
-  },
-  "ZID000024": {
-   "team_name": "僵尸波",
-   "total": 1829,
-   "rank_pts": 13,
-   "cup_pts": 10,
-   "goat_total": 1852
-  },
-  "ZID000026": {
-   "team_name": "僵尸翼",
-   "total": 1821,
-   "rank_pts": 12,
-   "cup_pts": 5,
-   "goat_total": 1838
-  },
-  "ZID000027": {
-   "team_name": "僵尸软糖",
-   "total": 1808,
-   "rank_pts": 11,
-   "cup_pts": 15,
-   "goat_total": 1834
-  },
-  "ZID000028": {
-   "team_name": "僵尸场长",
-   "total": 1792,
-   "rank_pts": 10,
-   "cup_pts": 10,
-   "goat_total": 1812
-  },
-  "ZID000029": {
-   "team_name": "僵尸G",
-   "total": 1769,
-   "rank_pts": 9,
-   "cup_pts": 20,
-   "goat_total": 1798
-  },
-  "ZID000030": {
-   "team_name": "僵尸虎",
-   "total": 1740,
-   "rank_pts": 8,
-   "cup_pts": 0,
-   "goat_total": 1748
-  },
-  "ZID000031": {
-   "team_name": "僵尸W²",
-   "total": 1714,
-   "rank_pts": 7,
-   "cup_pts": 5,
-   "goat_total": 1726
-  },
-  "ZID000032": {
-   "team_name": "僵尸青森",
-   "total": 1692,
-   "rank_pts": 6,
-   "cup_pts": 5,
-   "goat_total": 1703
-  },
-  "ZID000033": {
-   "team_name": "僵尸扣",
-   "total": 1649,
-   "rank_pts": 5,
-   "cup_pts": 0,
-   "goat_total": 1654
-  },
-  "ZID000034": {
-   "team_name": "僵尸背头",
-   "total": 1532,
-   "rank_pts": 4,
-   "cup_pts": 5,
-   "goat_total": 1541
-  },
-  "ZID000035": {
-   "team_name": "僵尸荷",
-   "total": 1121,
-   "rank_pts": 3,
-   "cup_pts": 0,
-   "goat_total": 1124
-  },
-  "ZID000036": {
-   "team_name": "僵尸春",
-   "total": 0,
-   "rank_pts": 0,
-   "cup_pts": 0,
-   "goat_total": 0
-  },
-  "ZID000037": {
-   "team_name": "僵尸芝士",
-   "total": 0,
-   "rank_pts": 0,
-   "cup_pts": 0,
-   "goat_total": 0
+  "season": "2324",
+  "participants": 37,
+  "formula_version": "goat_total_v1: total + rank_pts + cup_pts",
+  "generated_at": "2026-12-29T12:40:00+08:00",
+  "entries": {
+    "ZID000001": {
+      "team_name": "僵尸橘",
+      "total": 2188,
+      "rank_pts": 37,
+      "cup_pts": 15,
+      "goat_total": 2240,
+      "participants": 37,
+      "final_rank": 1,
+      "status": "ranked",
+      "manager_name": "O RG"
+    },
+    "ZID000002": {
+      "team_name": "僵尸平",
+      "total": 2124,
+      "rank_pts": 36,
+      "cup_pts": 30,
+      "goat_total": 2190,
+      "participants": 37,
+      "final_rank": 2,
+      "status": "ranked",
+      "manager_name": "Gooner Pyj"
+    },
+    "ZID000003": {
+      "team_name": "僵尸哀",
+      "total": 2114,
+      "rank_pts": 35,
+      "cup_pts": 5,
+      "goat_total": 2154,
+      "participants": 37,
+      "final_rank": 3,
+      "status": "ranked",
+      "manager_name": "Zombie Lin"
+    },
+    "ZID000004": {
+      "team_name": "僵尸机",
+      "total": 2043,
+      "rank_pts": 34,
+      "cup_pts": 10,
+      "goat_total": 2087,
+      "participants": 37,
+      "final_rank": 4,
+      "status": "ranked",
+      "manager_name": "Yiner Jiqi"
+    },
+    "ZID000005": {
+      "team_name": "僵尸豆",
+      "total": 2020,
+      "rank_pts": 33,
+      "cup_pts": 5,
+      "goat_total": 2058,
+      "participants": 37,
+      "final_rank": 5,
+      "status": "ranked",
+      "manager_name": "x dou"
+    },
+    "ZID000006": {
+      "team_name": "僵尸班",
+      "total": 2014,
+      "rank_pts": 32,
+      "cup_pts": 5,
+      "goat_total": 2051,
+      "participants": 37,
+      "final_rank": 6,
+      "status": "ranked",
+      "manager_name": "被封印的 班福德"
+    },
+    "ZID000007": {
+      "team_name": "僵尸发",
+      "total": 2004,
+      "rank_pts": 31,
+      "cup_pts": 10,
+      "goat_total": 2045,
+      "participants": 37,
+      "final_rank": 7,
+      "status": "ranked",
+      "manager_name": "Ray Wong"
+    },
+    "ZID000008": {
+      "team_name": "僵尸条",
+      "total": 2000,
+      "rank_pts": 30,
+      "cup_pts": 10,
+      "goat_total": 2040,
+      "participants": 37,
+      "final_rank": 8,
+      "status": "ranked",
+      "manager_name": "小条条 啊"
+    },
+    "ZID000009": {
+      "team_name": "僵尸歪",
+      "total": 1989,
+      "rank_pts": 29,
+      "cup_pts": 5,
+      "goat_total": 2023,
+      "participants": 37,
+      "final_rank": 9,
+      "status": "ranked",
+      "manager_name": "良田 僵尸版"
+    },
+    "ZID000010": {
+      "team_name": "僵尸果",
+      "total": 1973,
+      "rank_pts": 28,
+      "cup_pts": 10,
+      "goat_total": 2011,
+      "participants": 37,
+      "final_rank": 10,
+      "status": "ranked",
+      "manager_name": "Ryan Yin"
+    },
+    "ZID000011": {
+      "team_name": "僵尸哈",
+      "total": 1970,
+      "rank_pts": 27,
+      "cup_pts": 5,
+      "goat_total": 2002,
+      "participants": 37,
+      "final_rank": 11,
+      "status": "ranked",
+      "manager_name": "taca mochi"
+    },
+    "ZID000013": {
+      "team_name": "僵尸K",
+      "total": 1941,
+      "rank_pts": 26,
+      "cup_pts": 5,
+      "goat_total": 1972,
+      "participants": 37,
+      "final_rank": 12,
+      "status": "ranked",
+      "manager_name": "Sleep X"
+    },
+    "ZID000012": {
+      "team_name": "僵尸扎",
+      "total": 1937,
+      "rank_pts": 25,
+      "cup_pts": 25,
+      "goat_total": 1987,
+      "participants": 37,
+      "final_rank": 13,
+      "status": "ranked",
+      "manager_name": "僵尸 扎"
+    },
+    "ZID000016": {
+      "team_name": "僵尸ginger",
+      "total": 1930,
+      "rank_pts": 24,
+      "cup_pts": 5,
+      "goat_total": 1959,
+      "participants": 37,
+      "final_rank": 14,
+      "status": "ranked",
+      "manager_name": "book d"
+    },
+    "ZID000014": {
+      "team_name": "僵尸三儿",
+      "total": 1929,
+      "rank_pts": 23,
+      "cup_pts": 10,
+      "goat_total": 1962,
+      "participants": 37,
+      "final_rank": 15,
+      "status": "ranked",
+      "manager_name": "128080 贰"
+    },
+    "ZID000015": {
+      "team_name": "Lia Lee",
+      "total": 1924,
+      "rank_pts": 22,
+      "cup_pts": 15,
+      "goat_total": 1961,
+      "participants": 37,
+      "final_rank": 16,
+      "status": "ranked",
+      "manager_name": "jacky nyamekye"
+    },
+    "ZID000019": {
+      "team_name": "僵尸熊",
+      "total": 1910,
+      "rank_pts": 21,
+      "cup_pts": 5,
+      "goat_total": 1936,
+      "participants": 37,
+      "final_rank": 17,
+      "status": "ranked",
+      "manager_name": "PR Z"
+    },
+    "ZID000018": {
+      "team_name": "僵尸吴",
+      "total": 1905,
+      "rank_pts": 20,
+      "cup_pts": 15,
+      "goat_total": 1940,
+      "participants": 37,
+      "final_rank": 18,
+      "status": "ranked",
+      "manager_name": "notbad wu"
+    },
+    "ZID000017": {
+      "team_name": "僵尸andy",
+      "total": 1904,
+      "rank_pts": 19,
+      "cup_pts": 20,
+      "goat_total": 1943,
+      "participants": 37,
+      "final_rank": 19,
+      "status": "ranked",
+      "manager_name": "set forget"
+    },
+    "ZID000020": {
+      "team_name": "僵尸胡",
+      "total": 1876,
+      "rank_pts": 18,
+      "cup_pts": 5,
+      "goat_total": 1899,
+      "participants": 37,
+      "final_rank": 20,
+      "status": "ranked",
+      "manager_name": "Invariant Orange"
+    },
+    "ZID000021": {
+      "team_name": "僵尸炮",
+      "total": 1876,
+      "rank_pts": 18,
+      "cup_pts": 5,
+      "goat_total": 1899,
+      "participants": 37,
+      "final_rank": 20,
+      "status": "ranked",
+      "manager_name": "Paul DING"
+    },
+    "ZID000022": {
+      "team_name": "僵尸驰",
+      "total": 1867,
+      "rank_pts": 16,
+      "cup_pts": 10,
+      "goat_total": 1893,
+      "participants": 37,
+      "final_rank": 22,
+      "status": "ranked",
+      "manager_name": "像少年 啦飞驰"
+    },
+    "ZID000023": {
+      "team_name": "僵尸色",
+      "total": 1844,
+      "rank_pts": 15,
+      "cup_pts": 5,
+      "goat_total": 1864,
+      "participants": 37,
+      "final_rank": 23,
+      "status": "ranked",
+      "manager_name": "四行 倉庫"
+    },
+    "ZID000025": {
+      "team_name": "僵尸锤",
+      "total": 1830,
+      "rank_pts": 14,
+      "cup_pts": 5,
+      "goat_total": 1849,
+      "participants": 37,
+      "final_rank": 24,
+      "status": "ranked",
+      "manager_name": "John Dunn"
+    },
+    "ZID000024": {
+      "team_name": "僵尸波",
+      "total": 1829,
+      "rank_pts": 13,
+      "cup_pts": 10,
+      "goat_total": 1852,
+      "participants": 37,
+      "final_rank": 25,
+      "status": "ranked",
+      "manager_name": "黄皮肤才对 讲中文才对 中国人能飞 中国就是美"
+    },
+    "ZID000026": {
+      "team_name": "僵尸翼",
+      "total": 1821,
+      "rank_pts": 12,
+      "cup_pts": 5,
+      "goat_total": 1838,
+      "participants": 37,
+      "final_rank": 26,
+      "status": "ranked",
+      "manager_name": "A spirin"
+    },
+    "ZID000027": {
+      "team_name": "僵尸软糖",
+      "total": 1808,
+      "rank_pts": 11,
+      "cup_pts": 15,
+      "goat_total": 1834,
+      "participants": 37,
+      "final_rank": 27,
+      "status": "ranked",
+      "manager_name": "Erling Big Head Fish"
+    },
+    "ZID000028": {
+      "team_name": "僵尸场长",
+      "total": 1792,
+      "rank_pts": 10,
+      "cup_pts": 10,
+      "goat_total": 1812,
+      "participants": 37,
+      "final_rank": 28,
+      "status": "ranked",
+      "manager_name": "clyde smith"
+    },
+    "ZID000029": {
+      "team_name": "僵尸G",
+      "total": 1769,
+      "rank_pts": 9,
+      "cup_pts": 20,
+      "goat_total": 1798,
+      "participants": 37,
+      "final_rank": 29,
+      "status": "ranked",
+      "manager_name": "Ah Quan"
+    },
+    "ZID000030": {
+      "team_name": "僵尸虎",
+      "total": 1740,
+      "rank_pts": 8,
+      "cup_pts": 0,
+      "goat_total": 1748,
+      "participants": 37,
+      "final_rank": 30,
+      "status": "ranked",
+      "manager_name": "侵略如山 不动如山"
+    },
+    "ZID000031": {
+      "team_name": "僵尸W²",
+      "total": 1714,
+      "rank_pts": 7,
+      "cup_pts": 5,
+      "goat_total": 1726,
+      "participants": 37,
+      "final_rank": 31,
+      "status": "ranked",
+      "manager_name": "Sleepy Wang"
+    },
+    "ZID000032": {
+      "team_name": "僵尸青森",
+      "total": 1692,
+      "rank_pts": 6,
+      "cup_pts": 5,
+      "goat_total": 1703,
+      "participants": 37,
+      "final_rank": 32,
+      "status": "ranked",
+      "manager_name": "Jamie Zheng"
+    },
+    "ZID000033": {
+      "team_name": "僵尸扣",
+      "total": 1649,
+      "rank_pts": 5,
+      "cup_pts": 0,
+      "goat_total": 1654,
+      "participants": 37,
+      "final_rank": 33,
+      "status": "ranked",
+      "manager_name": "Nube Yun"
+    },
+    "ZID000034": {
+      "team_name": "僵尸背头",
+      "total": 1532,
+      "rank_pts": 4,
+      "cup_pts": 5,
+      "goat_total": 1541,
+      "participants": 37,
+      "final_rank": 34,
+      "status": "ranked",
+      "manager_name": "嚼克 X"
+    },
+    "ZID000035": {
+      "team_name": "僵尸荷",
+      "total": 1121,
+      "rank_pts": 3,
+      "cup_pts": 0,
+      "goat_total": 1124,
+      "participants": 37,
+      "final_rank": 35,
+      "status": "ranked",
+      "manager_name": "51-1 SH"
+    },
+    "ZID000036": {
+      "team_name": "僵尸春",
+      "total": 0,
+      "rank_pts": 0,
+      "cup_pts": 0,
+      "goat_total": 0,
+      "participants": 37,
+      "final_rank": null,
+      "status": "no_score",
+      "manager_name": "less ainz"
+    },
+    "ZID000037": {
+      "team_name": "僵尸芝士",
+      "total": 0,
+      "rank_pts": 0,
+      "cup_pts": 0,
+      "goat_total": 0,
+      "participants": 37,
+      "final_rank": null,
+      "status": "no_score",
+      "manager_name": "Joseph Jukes"
+    }
   }
- }
 }

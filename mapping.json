@@ -1,1502 +1,2046 @@
 {
   "description": "ZBL 僵尸联赛队伍映射表 — 由 ZBL Master.xlsx 自动生成 2026-08-27",
-  "updated_by": "小娜 2026-10-27 改名（僵尸美凌格→僵尸BA）",
+  "updated_by": "小娜 2026-12-29 补 manager_name/status/aliases/debut_season/last_season（Q37 FEATURE-DATA-ASSESSMENT §3.1）",
   "teams": [
     {
       "zid": "ZID000001",
       "team_name": "僵尸橘",
-      "manager_name": "",
+      "manager_name": "O RG",
       "entry_ids": {
         "2324": 5570766,
         "2425": 759990,
         "2526": 158861,
         "2627": 234814
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000002",
       "team_name": "僵尸平",
-      "manager_name": "",
+      "manager_name": "Gooner Pyj",
       "entry_ids": {
         "2324": 32969,
         "2425": 1161256,
         "2526": 357744,
         "2627": 763946
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000003",
       "team_name": "僵尸哀",
-      "manager_name": "",
+      "manager_name": "Zombie Lin",
       "entry_ids": {
         "2324": 5632303,
         "2425": 102565,
         "2526": 423997,
         "2627": 273861
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000004",
       "team_name": "僵尸机",
-      "manager_name": "",
+      "manager_name": "Yiner Jiqi",
       "entry_ids": {
         "2324": 16624,
         "2425": 24853,
         "2526": 46450,
         "2627": 31817
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000005",
       "team_name": "僵尸豆",
-      "manager_name": "",
+      "manager_name": "x dou",
       "entry_ids": {
         "2324": 5602147,
         "2425": 2136503,
         "2526": 3654799,
         "2627": 3936346
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000006",
       "team_name": "僵尸班",
-      "manager_name": "",
+      "manager_name": "被封印的 班福德",
       "entry_ids": {
         "2324": 5642039,
         "2425": 1429405,
         "2526": 2031462,
         "2627": 4028335
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000007",
       "team_name": "僵尸发",
-      "manager_name": "",
+      "manager_name": "Ray Wong",
       "entry_ids": {
         "2324": 566574,
         "2425": 929857,
         "2526": 4396083,
         "2627": 3877135
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000008",
       "team_name": "僵尸条",
-      "manager_name": "",
+      "manager_name": "小条条 啊",
       "entry_ids": {
         "2324": 5933397,
         "2425": 1947870,
         "2526": 3276931,
         "2627": "4764624"
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000009",
       "team_name": "僵尸歪",
-      "manager_name": "",
+      "manager_name": "良田 僵尸版",
       "entry_ids": {
         "2324": 5682358,
         "2425": 760188,
         "2526": 2533132,
         "2627": 2488478
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000010",
       "team_name": "僵尸果",
-      "manager_name": "",
+      "manager_name": "Ryan Yin",
       "entry_ids": {
         "2324": 5699416,
         "2425": 7299939,
         "2526": 2454560,
         "2627": 2498157
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000011",
       "team_name": "僵尸哈",
-      "manager_name": "",
+      "manager_name": "taca mochi",
       "entry_ids": {
         "2324": 5489262,
         "2425": 462752,
         "2526": 1115517,
         "2627": 1156075
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000012",
       "team_name": "僵尸扎",
-      "manager_name": "",
+      "manager_name": "僵尸 扎",
       "entry_ids": {
         "2324": 5609957,
         "2425": 910394,
         "2526": 1948749,
         "2627": 39853
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000013",
       "team_name": "僵尸K",
-      "manager_name": "",
+      "manager_name": "Sleep X",
       "entry_ids": {
         "2324": 4753463,
         "2425": 188423,
         "2526": 70560,
         "2627": 41403
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000014",
       "team_name": "僵尸三儿",
-      "manager_name": "",
+      "manager_name": "128080 贰",
       "entry_ids": {
         "2324": 5669712,
         "2425": 139852,
         "2526": 58672,
         "2627": 48777
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000015",
       "team_name": "Lia Lee",
-      "manager_name": "",
+      "manager_name": "jacky nyamekye",
       "entry_ids": {
         "2324": 7462829,
         "2425": null,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2324",
+      "last_season": "2324",
+      "aliases": []
     },
     {
       "zid": "ZID000016",
       "team_name": "僵尸ginger",
-      "manager_name": "",
+      "manager_name": "book d",
       "entry_ids": {
         "2324": 514859,
         "2425": 878571,
         "2526": 2532669,
         "2627": 2583556
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000017",
       "team_name": "僵尸andy",
-      "manager_name": "",
+      "manager_name": "set forget",
       "entry_ids": {
         "2324": 5587616,
         "2425": 1423522,
         "2526": 3772727,
         "2627": 3966621
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000018",
       "team_name": "僵尸吴",
-      "manager_name": "",
+      "manager_name": "notbad wu",
       "entry_ids": {
         "2324": 593651,
         "2425": 2022507,
         "2526": 2541271,
         "2627": 2307414
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000019",
       "team_name": "僵尸熊",
-      "manager_name": "",
+      "manager_name": "PR Z",
       "entry_ids": {
         "2324": 6367875,
         "2425": 12160,
         "2526": null,
         "2627": 8804676
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000020",
       "team_name": "僵尸胡",
-      "manager_name": "",
+      "manager_name": "Invariant Orange",
       "entry_ids": {
         "2324": 5578965,
         "2425": 67709,
         "2526": 3215892,
         "2627": 1846031
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000021",
       "team_name": "僵尸炮",
-      "manager_name": "",
+      "manager_name": "Paul DING",
       "entry_ids": {
         "2324": 18366,
         "2425": 31789,
         "2526": 29232,
         "2627": 39639
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000022",
       "team_name": "僵尸驰",
-      "manager_name": "",
+      "manager_name": "像少年 啦飞驰",
       "entry_ids": {
         "2324": 5672143,
         "2425": 32498,
         "2526": 322958,
         "2627": 21766
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000023",
       "team_name": "僵尸色",
-      "manager_name": "",
+      "manager_name": "四行 倉庫",
       "entry_ids": {
         "2324": 30206,
         "2425": 107064,
         "2526": 107000,
         "2627": 39963
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000024",
       "team_name": "僵尸波",
-      "manager_name": "",
+      "manager_name": "黄皮肤才对 讲中文才对 中国人能飞 中国就是美",
       "entry_ids": {
         "2324": 5569200,
         "2425": 104247,
         "2526": 25872,
         "2627": 114733
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000025",
       "team_name": "僵尸锤",
-      "manager_name": "",
+      "manager_name": "John Dunn",
       "entry_ids": {
         "2324": 5900002,
         "2425": 1968223,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2324",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000026",
       "team_name": "僵尸翼",
-      "manager_name": "",
+      "manager_name": "A spirin",
       "entry_ids": {
         "2324": 5897952,
         "2425": 88524,
         "2526": 833278,
         "2627": 410867
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000027",
       "team_name": "僵尸软糖",
-      "manager_name": "",
+      "manager_name": "Erling Big Head Fish",
       "entry_ids": {
         "2324": 6834716,
         "2425": 1633114,
         "2526": 424284,
         "2627": 2675893
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000028",
       "team_name": "僵尸场长",
-      "manager_name": "",
+      "manager_name": "clyde smith",
       "entry_ids": {
         "2324": 7450178,
         "2425": 1961553,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2324",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000029",
       "team_name": "僵尸G",
-      "manager_name": "",
+      "manager_name": "Ah Quan",
       "entry_ids": {
         "2324": 5587524,
         "2425": 179524,
         "2526": 1836586,
         "2627": 705380
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000030",
       "team_name": "僵尸虎",
-      "manager_name": "",
+      "manager_name": "侵略如山 不动如山",
       "entry_ids": {
         "2324": 5484857,
         "2425": 49504,
         "2526": 855550,
         "2627": 4013197
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000031",
       "team_name": "僵尸W²",
-      "manager_name": "",
+      "manager_name": "Sleepy Wang",
       "entry_ids": {
         "2324": 13316,
         "2425": 3959322,
         "2526": 157489,
         "2627": 7549452
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000032",
       "team_name": "僵尸青森",
-      "manager_name": "",
+      "manager_name": "Jamie Zheng",
       "entry_ids": {
         "2324": 5591327,
         "2425": 94189,
         "2526": 845105,
         "2627": 35654
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000033",
       "team_name": "僵尸扣",
-      "manager_name": "",
+      "manager_name": "Nube Yun",
       "entry_ids": {
         "2324": 5585096,
         "2425": 3816535,
         "2526": 45587,
         "2627": 2460905
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000034",
       "team_name": "僵尸背头",
-      "manager_name": "",
+      "manager_name": "嚼克 X",
       "entry_ids": {
         "2324": 19625,
         "2425": 36634,
         "2526": 103255,
         "2627": 247810
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000035",
       "team_name": "僵尸荷",
-      "manager_name": "",
+      "manager_name": "51-1 SH",
       "entry_ids": {
         "2324": 14335,
         "2425": 23403,
         "2526": 32695,
         "2627": 21173
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000036",
       "team_name": "僵尸春",
-      "manager_name": "",
+      "manager_name": "less ainz",
       "entry_ids": {
         "2324": 5580849,
         "2425": 49733,
         "2526": 828745,
         "2627": 680025
-      }
+      },
+      "status": "active",
+      "debut_season": "2324",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000037",
       "team_name": "僵尸芝士",
-      "manager_name": "",
+      "manager_name": "Joseph Jukes",
       "entry_ids": {
         "2324": 521818,
         "2425": null,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2324",
+      "last_season": "2324",
+      "aliases": []
     },
     {
       "zid": "ZID000038",
       "team_name": "僵尸笨",
-      "manager_name": "",
+      "manager_name": "僵尸 笨",
       "entry_ids": {
         "2324": null,
         "2425": 756252,
         "2526": 251591,
         "2627": 176642
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000039",
       "team_name": "僵尸吉鲁",
-      "manager_name": "",
+      "manager_name": "Amy Neverland",
       "entry_ids": {
         "2324": null,
         "2425": 12687,
         "2526": 39271,
         "2627": 27004
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000040",
       "team_name": "僵尸鬼",
-      "manager_name": "",
+      "manager_name": "鬼嗨 嗨嗨嗨",
       "entry_ids": {
         "2324": null,
         "2425": 184573,
         "2526": 772189,
         "2627": 2459359
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000041",
       "team_name": "僵尸俊凯",
-      "manager_name": "",
+      "manager_name": "Cheny Ye",
       "entry_ids": {
         "2324": null,
         "2425": 98700,
         "2526": 2454300,
         "2627": 708496
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000042",
       "team_name": "僵尸雕",
-      "manager_name": "",
+      "manager_name": "僵尸 雕",
       "entry_ids": {
         "2324": null,
         "2425": 24592,
         "2526": 886955,
         "2627": 748108
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000043",
       "team_name": "僵尸北海",
-      "manager_name": "",
+      "manager_name": "Kenny Liu",
       "entry_ids": {
         "2324": null,
         "2425": 763582,
         "2526": 6841,
         "2627": 9018
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000044",
       "team_name": "僵尸gu",
-      "manager_name": "",
+      "manager_name": "gu Jackie",
       "entry_ids": {
         "2324": null,
         "2425": 768214,
         "2526": 476562,
         "2627": 74886
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000045",
       "team_name": "僵尸教主",
-      "manager_name": "",
+      "manager_name": "Jaike Pearce-Titley",
       "entry_ids": {
         "2324": null,
         "2425": 767811,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000046",
       "team_name": "僵尸dt",
-      "manager_name": "",
+      "manager_name": "Brian.zb Liu",
       "entry_ids": {
         "2324": null,
         "2425": 767209,
         "2526": 2075603,
         "2627": 188016
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000047",
       "team_name": "僵尸E",
-      "manager_name": "",
+      "manager_name": "Eric Wu",
       "entry_ids": {
         "2324": null,
         "2425": 11596,
         "2526": 16547,
         "2627": 12869
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000048",
       "team_name": "僵尸堡",
-      "manager_name": "",
+      "manager_name": "李 李",
       "entry_ids": {
         "2324": null,
         "2425": 17983,
         "2526": 9079,
         "2627": 3324
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000049",
       "team_name": "僵尸Conan",
-      "manager_name": "",
+      "manager_name": "나의 좀비 계정",
       "entry_ids": {
         "2324": null,
         "2425": 68809,
         "2526": 28102,
         "2627": 1654415
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000050",
       "team_name": "僵尸Yemon",
-      "manager_name": "",
+      "manager_name": "Yemon Huang",
       "entry_ids": {
         "2324": null,
         "2425": 787951,
         "2526": 116331,
         "2627": 2549850
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000051",
       "team_name": "僵尸甲",
-      "manager_name": "",
+      "manager_name": "甲 僵尸",
       "entry_ids": {
         "2324": null,
         "2425": 78583,
         "2526": 839296,
         "2627": 302417
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000052",
       "team_name": "僵尸杭",
-      "manager_name": "",
+      "manager_name": "杰 马",
       "entry_ids": {
         "2324": null,
         "2425": 99887,
         "2526": 861405,
         "2627": 5122813
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000053",
       "team_name": "僵尸僵",
-      "manager_name": "",
+      "manager_name": "w J",
       "entry_ids": {
         "2324": null,
         "2425": 87253,
         "2526": null,
         "2627": 192199
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000054",
       "team_name": "僵尸LAK",
-      "manager_name": "",
+      "manager_name": "LA LAK",
       "entry_ids": {
         "2324": null,
         "2425": 1897105,
         "2526": 819181,
         "2627": 41051
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000055",
       "team_name": "僵尸尼",
-      "manager_name": "",
+      "manager_name": "Jays Go",
       "entry_ids": {
         "2324": null,
         "2425": 1961869,
         "2526": 99274,
         "2627": 2297516
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000056",
       "team_name": "僵尸数字",
-      "manager_name": "",
+      "manager_name": "Loki 0-0",
       "entry_ids": {
         "2324": null,
         "2425": 793574,
         "2526": 89093,
         "2627": 27198
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000057",
       "team_name": "僵尸星魂",
-      "manager_name": "",
+      "manager_name": "星 魂",
       "entry_ids": {
         "2324": null,
         "2425": 15850,
         "2526": 5267873,
         "2627": 2922022
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000058",
       "team_name": "僵尸螺蛳粉",
-      "manager_name": "",
+      "manager_name": "Cedric Zhou",
       "entry_ids": {
         "2324": null,
         "2425": 959187,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000059",
       "team_name": "僵尸易风",
-      "manager_name": "",
+      "manager_name": "Kiran Vinu",
       "entry_ids": {
         "2324": null,
         "2425": 146181,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000060",
       "team_name": "僵尸Ballad",
-      "manager_name": "",
+      "manager_name": "zizou ayad",
       "entry_ids": {
         "2324": null,
         "2425": 71573,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000061",
       "team_name": "僵尸Disco",
-      "manager_name": "",
+      "manager_name": "失意 阵线联盟",
       "entry_ids": {
         "2324": null,
         "2425": 191783,
         "2526": 416931,
         "2627": 69835
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000062",
       "team_name": "僵尸光",
-      "manager_name": "",
+      "manager_name": "进藤 光",
       "entry_ids": {
         "2324": null,
         "2425": 279817,
         "2526": null,
         "2627": 740921
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000063",
       "team_name": "僵尸吴佳慧",
-      "manager_name": "",
+      "manager_name": "吴 佳慧",
       "entry_ids": {
         "2324": null,
         "2425": 88380,
         "2526": 9305601,
         "2627": 5963015
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000064",
       "team_name": "僵尸新",
-      "manager_name": "",
+      "manager_name": "僵尸 新",
       "entry_ids": {
         "2324": null,
         "2425": 135879,
         "2526": 86980,
         "2627": 20359
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000065",
       "team_name": "僵尸Leo",
-      "manager_name": "",
+      "manager_name": "Seb de Pury",
       "entry_ids": {
         "2324": null,
         "2425": 3959840,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000066",
       "team_name": "僵尸霆",
-      "manager_name": "",
+      "manager_name": "Romeo Zhao",
       "entry_ids": {
         "2324": null,
         "2425": 226702,
         "2526": 124437,
         "2627": 102177
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000067",
       "team_name": "僵尸鹰",
-      "manager_name": "",
+      "manager_name": "Jack Li",
       "entry_ids": {
         "2324": null,
         "2425": 4336985,
         "2526": 7503252,
         "2627": "4765290"
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000068",
       "team_name": "僵尸番茄狗",
-      "manager_name": "",
+      "manager_name": "Chris Paul",
       "entry_ids": {
         "2324": null,
         "2425": 1959380,
         "2526": 849280,
         "2627": 2695340
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000069",
       "team_name": "僵尸DAY",
-      "manager_name": "",
+      "manager_name": "Alan Palfreyman",
       "entry_ids": {
         "2324": null,
         "2425": 5209124,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000070",
       "team_name": "僵尸B15",
-      "manager_name": "",
+      "manager_name": "僵尸 B15",
       "entry_ids": {
         "2324": null,
         "2425": 5730694,
         "2526": 697159,
         "2627": 19148
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000071",
       "team_name": "僵尸tasi",
-      "manager_name": "",
+      "manager_name": "Alaa Eddine",
       "entry_ids": {
         "2324": null,
         "2425": 1461864,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000072",
       "team_name": "僵尸知行",
-      "manager_name": "",
+      "manager_name": "Brennan Klein",
       "entry_ids": {
         "2324": null,
         "2425": 60864,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000073",
       "team_name": "僵史史",
-      "manager_name": "",
+      "manager_name": "511 fplchina.top",
       "entry_ids": {
         "2324": null,
         "2425": 29623,
         "2526": 34089,
         "2627": 24932
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000074",
       "team_name": "僵尸小火龙",
-      "manager_name": "",
+      "manager_name": "Trent Russell",
       "entry_ids": {
         "2324": null,
         "2425": 1335877,
         "2526": null,
         "2627": 3047306
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000075",
       "team_name": "僵尸14",
-      "manager_name": "",
+      "manager_name": "JY Lee",
       "entry_ids": {
         "2324": null,
         "2425": 3402690,
         "2526": 1161084,
         "2627": "4764595"
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000076",
       "team_name": "僵尸轻狂",
-      "manager_name": "",
+      "manager_name": "Michael McLean",
       "entry_ids": {
         "2324": null,
         "2425": 7252971,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000077",
       "team_name": "僵尸大胡子",
-      "manager_name": "",
+      "manager_name": "james cullen",
       "entry_ids": {
         "2324": null,
         "2425": 4937579,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000078",
       "team_name": "僵尸Pluto",
-      "manager_name": "",
+      "manager_name": "King Kun",
       "entry_ids": {
         "2324": null,
         "2425": 3959051,
         "2526": 827569,
         "2627": 681465
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000079",
       "team_name": "僵尸肉用",
-      "manager_name": "",
+      "manager_name": "Awais Mahroof",
       "entry_ids": {
         "2324": null,
         "2425": 3961308,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000080",
       "team_name": "僵尸师弟",
-      "manager_name": "",
+      "manager_name": "Kevin Wang",
       "entry_ids": {
         "2324": null,
         "2425": 286598,
         "2526": null,
         "2627": 5963427
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000081",
       "team_name": "僵尸农场主",
-      "manager_name": "",
+      "manager_name": "Jim Guo",
       "entry_ids": {
         "2324": null,
         "2425": 5728850,
         "2526": 9162175,
         "2627": 6986242
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000082",
       "team_name": "僵尸林",
-      "manager_name": "",
+      "manager_name": "Sahil Singla",
       "entry_ids": {
         "2324": null,
         "2425": 5788538,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000083",
       "team_name": "僵尸小姜",
-      "manager_name": "",
+      "manager_name": "Austin Hansen",
       "entry_ids": {
         "2324": null,
         "2425": 5729089,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000084",
       "team_name": "僵尸梨",
-      "manager_name": "",
+      "manager_name": "僵尸 梨",
       "entry_ids": {
         "2324": null,
         "2425": 5982453,
         "2526": 3436392,
         "2627": "4850147"
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000085",
       "team_name": "僵尸818",
-      "manager_name": "",
+      "manager_name": "KaKa Wu",
       "entry_ids": {
         "2324": null,
         "2425": 2127096,
         "2526": null,
         "2627": 2473971
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000086",
       "team_name": "僵尸Alger",
-      "manager_name": "",
+      "manager_name": "Alger Lee",
       "entry_ids": {
         "2324": null,
         "2425": 3062752,
         "2526": 620750,
         "2627": 100586
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000087",
       "team_name": "僵尸霉霉",
-      "manager_name": "",
+      "manager_name": "Jacquet Canvot",
       "entry_ids": {
         "2324": null,
         "2425": 113927,
         "2526": 41077,
         "2627": 2668675
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000088",
       "team_name": "僵尸che",
-      "manager_name": "",
+      "manager_name": "Muma ren",
       "entry_ids": {
         "2324": null,
         "2425": 751759,
         "2526": 343926,
         "2627": 20362
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000089",
       "team_name": "僵尸kw",
-      "manager_name": "",
+      "manager_name": "红魔 Kw",
       "entry_ids": {
         "2324": null,
         "2425": 6449602,
         "2526": 559490,
         "2627": 182776
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000090",
       "team_name": "僵尸将臣",
-      "manager_name": "",
+      "manager_name": "zombiefan tasis",
       "entry_ids": {
         "2324": null,
         "2425": 8312273,
         "2526": 407962,
         "2627": 1353220
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000091",
       "team_name": "僵尸tian",
-      "manager_name": "",
+      "manager_name": "Mashrur Abir",
       "entry_ids": {
         "2324": null,
         "2425": 8043849,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000092",
       "team_name": "僵尸Gary",
-      "manager_name": "",
+      "manager_name": "Ian Edmonds",
       "entry_ids": {
         "2324": null,
         "2425": 171937,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000093",
       "team_name": "僵尸没电",
-      "manager_name": "",
+      "manager_name": "Jason Davey",
       "entry_ids": {
         "2324": null,
         "2425": 5680323,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000094",
       "team_name": "僵尸Kai",
-      "manager_name": "",
+      "manager_name": "joan andres-deiss",
       "entry_ids": {
         "2324": null,
         "2425": 2087548,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000095",
       "team_name": "僵尸Caroline",
-      "manager_name": "",
+      "manager_name": "wajih zitouni",
       "entry_ids": {
         "2324": null,
         "2425": 5827400,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000096",
       "team_name": "僵尸省时",
-      "manager_name": "",
+      "manager_name": "Ahmed Negm",
       "entry_ids": {
         "2324": null,
         "2425": 117009,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000097",
       "team_name": "僵尸布朗尼",
-      "manager_name": "",
+      "manager_name": "Usman Saddique",
       "entry_ids": {
         "2324": null,
         "2425": 1002148,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000098",
       "team_name": "僵尸整活",
-      "manager_name": "",
+      "manager_name": "Zach Halliwell",
       "entry_ids": {
         "2324": null,
         "2425": 6418375,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000099",
       "team_name": "僵尸R",
-      "manager_name": "",
+      "manager_name": "Reed Z",
       "entry_ids": {
         "2324": null,
         "2425": 7281612,
         "2526": 5993230,
         "2627": 7683161
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000100",
       "team_name": "僵尸快乐时光",
-      "manager_name": "",
+      "manager_name": "Ryûsuke Hamaguchi",
       "entry_ids": {
         "2324": null,
         "2425": 36140,
         "2526": 8055109,
         "2627": 7566792
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000101",
       "team_name": "僵尸jojo",
-      "manager_name": "",
+      "manager_name": "Alan Beer",
       "entry_ids": {
         "2324": null,
         "2425": 7348864,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000102",
       "team_name": "僵尸传奇",
-      "manager_name": "",
+      "manager_name": "骥 郝",
       "entry_ids": {
         "2324": null,
         "2425": 7811021,
         "2526": 1533121,
         "2627": 55436
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000103",
       "team_name": "僵尸赵",
-      "manager_name": "",
+      "manager_name": "中 赵",
       "entry_ids": {
         "2324": null,
         "2425": 1278864,
         "2526": 420023,
         "2627": 25053
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000104",
       "team_name": "僵尸默",
-      "manager_name": "",
+      "manager_name": "GHASSAN ALDUAIS",
       "entry_ids": {
         "2324": null,
         "2425": 6296922,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000105",
       "team_name": "僵尸海笛",
-      "manager_name": "",
+      "manager_name": "僵尸 海笛",
       "entry_ids": {
         "2324": null,
         "2425": 8375810,
         "2526": 76303,
         "2627": 38293
-      }
+      },
+      "status": "active",
+      "debut_season": "2425",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000106",
       "team_name": "僵尸莫戳我",
-      "manager_name": "",
+      "manager_name": "SA HE D",
       "entry_ids": {
         "2324": null,
         "2425": 8126355,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000107",
       "team_name": "僵尸云端",
-      "manager_name": "",
+      "manager_name": "ROSSO VERDE --",
       "entry_ids": {
         "2324": null,
         "2425": 8121578,
         "2526": 9325754,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2526",
+      "aliases": []
     },
     {
       "zid": "ZID000108",
       "team_name": "僵尸肥罗",
-      "manager_name": "",
+      "manager_name": "raul zondag",
       "entry_ids": {
         "2324": null,
         "2425": 8553136,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000109",
       "team_name": "僵尸Seiya",
-      "manager_name": "",
+      "manager_name": "Hfh Dghj",
       "entry_ids": {
         "2324": null,
         "2425": 8132529,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000110",
       "team_name": "僵尸LHT",
-      "manager_name": "",
+      "manager_name": "Oluwasegun Oladipupo",
       "entry_ids": {
         "2324": null,
         "2425": 6628987,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000111",
       "team_name": "僵尸EL",
-      "manager_name": "",
+      "manager_name": "DEVENDRA KUMAR MEENA",
       "entry_ids": {
         "2324": null,
         "2425": 8115757,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000112",
       "team_name": "僵尸五十六",
-      "manager_name": "",
+      "manager_name": "Kieran Bissett",
       "entry_ids": {
         "2324": null,
         "2425": 1455128,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000113",
       "team_name": "僵尸KEVIN",
-      "manager_name": "",
+      "manager_name": "Joshua Jagger",
       "entry_ids": {
         "2324": null,
         "2425": 68118,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2425",
+      "last_season": "2425",
+      "aliases": []
     },
     {
       "zid": "ZID000114",
       "team_name": "僵尸欧迅",
-      "manager_name": "",
+      "manager_name": "月下 尘星",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 107854,
         "2627": 22600
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000115",
       "team_name": "僵尸反三俗",
-      "manager_name": "",
+      "manager_name": "Yilu Chen",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 148165,
         "2627": 3267275
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000116",
       "team_name": "僵尸马",
-      "manager_name": "",
+      "manager_name": "Ma Xc",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 947428,
         "2627": 3775621
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000117",
       "team_name": "僵尸团",
-      "manager_name": "",
+      "manager_name": "木头 人",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 79099,
         "2627": 16962
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000118",
       "team_name": "僵尸ro",
-      "manager_name": "",
+      "manager_name": "zhou rokkie",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 2042264,
         "2627": 27901
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000119",
       "team_name": "僵尸椰",
-      "manager_name": "",
+      "manager_name": "Georgia Zhu",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 4395033,
         "2627": 700554
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000120",
       "team_name": "僵尸小卡",
-      "manager_name": "",
+      "manager_name": "CARD Zombie",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 6113401,
         "2627": 158694
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000121",
       "team_name": "僵尸小光",
-      "manager_name": "",
+      "manager_name": "Hikari X",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 6033546,
         "2627": "4775017"
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000122",
       "team_name": "僵尸船",
-      "manager_name": "",
+      "manager_name": "宇宙唯一独角兽 波尔津吉斯",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 6009090,
         "2627": 2468224
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000123",
       "team_name": "僵尸Dtum",
-      "manager_name": "",
+      "manager_name": "Gary Cao",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 109038,
         "2627": 2656396
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000124",
       "team_name": "僵尸丹顿",
-      "manager_name": "",
+      "manager_name": "Zombie Denton",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 6116926,
         "2627": 681608
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000125",
       "team_name": "僵尸脑",
-      "manager_name": "",
+      "manager_name": "H B",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 741774
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000126",
       "team_name": "僵尸Clichy",
-      "manager_name": "",
+      "manager_name": "Zombie Clichy",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 3242549
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000127",
       "team_name": "僵尸武大三粗",
-      "manager_name": "",
+      "manager_name": "WHU Widest One",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 9274849,
         "2627": "4854554"
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000128",
       "team_name": "僵尸DDDD",
-      "manager_name": "",
+      "manager_name": "Zombie DD",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 760250
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000129",
       "team_name": "僵尸萨卡",
-      "manager_name": "",
+      "manager_name": "Nathan Price",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 2862056,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2526",
+      "last_season": "2526",
+      "aliases": []
     },
     {
       "zid": "ZID000130",
       "team_name": "僵尸Deep Sick",
-      "manager_name": "",
+      "manager_name": "Freddie Schofield",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 3899480,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2526",
+      "last_season": "2526",
+      "aliases": []
     },
     {
       "zid": "ZID000131",
       "team_name": "僵尸林黄",
-      "manager_name": "",
+      "manager_name": "Kai H",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 8059742,
         "2627": 7488949
-      }
+      },
+      "status": "active",
+      "debut_season": "2526",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000132",
       "team_name": "僵尸马头",
-      "manager_name": "",
+      "manager_name": "SHuku SHaker",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": 4461853,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": "2526",
+      "last_season": "2526",
+      "aliases": []
     },
     {
       "zid": "ZID000133",
       "team_name": "僵尸企鹅",
-      "manager_name": "",
+      "manager_name": "En Hu",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 829545
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000134",
       "team_name": "僵尸龙王",
-      "manager_name": "",
+      "manager_name": "Eva Li",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 2459887
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000135",
       "team_name": "僵尸xzz",
-      "manager_name": "",
+      "manager_name": "JEREMY Xiong",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 2493076
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000136",
       "team_name": "僵尸猪",
-      "manager_name": "",
+      "manager_name": "Kevin Zhu",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 2499268
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000137",
@@ -1507,84 +2051,116 @@
         "2425": null,
         "2526": null,
         "2627": null
-      }
+      },
+      "status": "retired",
+      "debut_season": null,
+      "last_season": null,
+      "aliases": []
     },
     {
       "zid": "ZID138",
       "team_name": "僵尸天才",
-      "manager_name": "",
+      "manager_name": "足球 地才",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 3468570
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID139",
       "team_name": "僵尸毛",
-      "manager_name": "",
+      "manager_name": "just doit",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 1423179
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID140",
       "team_name": "僵尸雷子",
-      "manager_name": "",
+      "manager_name": "Lei XiYun",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 250721
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID141",
       "team_name": "僵尸BA",
-      "manager_name": "",
+      "manager_name": "BA Xiao",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 2463039
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000142",
       "team_name": "僵尸mk",
-      "manager_name": "",
+      "manager_name": "mk mk",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 3667894
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000143",
       "team_name": "僵尸kimi",
-      "manager_name": "",
+      "manager_name": "Kimi Xu",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 688913
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     },
     {
       "zid": "ZID000144",
       "team_name": "僵尸law陈",
-      "manager_name": "",
+      "manager_name": "Frank Chen",
       "entry_ids": {
         "2324": null,
         "2425": null,
         "2526": null,
         "2627": 4798217
-      }
+      },
+      "status": "active",
+      "debut_season": "2627",
+      "last_season": "2627",
+      "aliases": []
     }
   ]
 }
